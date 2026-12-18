@@ -1,0 +1,12 @@
+# Example record shape only -- every value below is an illustrative
+# placeholder (fake id, made-up epoch seconds, example rates), not a
+# real instance and not a real price.
+instance_id: example-instance   # example identifier
+state: running                  # example state
+last_activity_at: 96400         # example: last activity at epoch 96400
+now: 100000                     # example: judgement time
+idle_timeout_minutes: 30        # example threshold, tune to your quota
+active_window_minutes: 5        # example active window
+expected_state: shutdown        # example: should have been shut down
+owner_decision: pending         # example: owner has not decided yet
+burn_rate_per_hour: 2           # example rate only, for the estimate
